@@ -1,0 +1,18 @@
+# Python Virtual Environments
+venv/
+env/
+.env
+
+# Python Compiled Bytecode
+__pycache__/
+*.pyc
+
+# Local Raw Datasets and Generated Outputs (Kept local only)
+College_Admission.csv
+*.csv
+*.json
+ledgers/
+
+# Operating System Files
+.DS_Store
+Thumbs.db
