@@ -1,7 +1,22 @@
-# Privacy Budget Visualizer: Cross-System Differential Privacy Accounting in Higher Education
+<p align="center">
+  <a href="https://adityastyn-portfolio.vercel.app/#/projects"><img src=".github/assets/banner.svg" alt="Privacy Budget Visualizer" width="100%"></a>
+</p>
 
+<p align="center">
+  <img src=".github/assets/stack.svg" alt="Python · diffprivlib · OpenDP · scikit-learn · Pandas · Plotly · Streamlit" height="36">
+</p>
+
+<p align="center">
+  <b>Privacy Budget Visualizer</b> — Tracks cumulative privacy loss under sequential composition across independent educational ML systems. IIT Madras, Centre for Responsible AI.
+  <br><br>
+  <a href="https://adityastyn-portfolio.vercel.app"><b>Portfolio</b></a> &nbsp;·&nbsp; <a href="https://github.com/adityastyn"><b>GitHub</b></a> &nbsp;·&nbsp; <a href="https://linkedin.com/in/aditya-satyanarayanan"><b>LinkedIn</b></a>
+</p>
+
+---
+
+<!-- body -->
 **Institution:** IIT Madras, Centre for Responsible AI (CeRAI)  
-**Developer:** Aditya Satynarayanan (B.Tech, SRM Institute of Science and Technology)  
+**Developer:** Aditya Satyanarayanan (B.Tech, SRM Institute of Science and Technology)  
 
 ---
 
@@ -52,5 +67,12 @@ Privacy-Budget-Visualizer/
 └── .gitignore                # Excludes local environments, raw datasets, and auto-generated data caches
 
 ## License & Intellectual Property
-© 2026 Aditya Satynarayanan (IIT Madras / CeRAI). All Rights Reserved.  
+© 2026 Aditya Satyanarayanan (IIT Madras / CeRAI). All Rights Reserved.  
 This is a proprietary research codebase. Unauthorized copying, modification, or distribution of these files is strictly prohibited.
+<!-- /body -->
+
+---
+
+<p align="center">
+  <a href="https://adityastyn-portfolio.vercel.app"><img src=".github/assets/footer.svg" alt="Aditya Satyanarayanan · portfolio" width="100%"></a>
+</p>
