@@ -16,7 +16,7 @@
 
 <!-- body -->
 **Institution:** IIT Madras, Centre for Responsible AI (CeRAI)  
-**Developer:** Aditya Satyanarayanan (B.Tech, SRM Institute of Science and Technology)  
+**Developer:** Aditya Satyanarayanan  
 
 ---
 
